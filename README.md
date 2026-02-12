@@ -17,9 +17,9 @@ Modularité : Automatisation du chargement des classes avec l'autoloading.
 ## 📁 Architecture du Projet
 Le projet suit une structure professionnelle séparant le point d'accès public de la logique métier.
 
-/public : Seul dossier exposé au Web. Contient l'index et les ressources statiques.
+`/public` : Seul dossier exposé au Web. Contient l'index et les ressources statiques.
 
-/src : Coeur de l'application (Classes, fonctions utilitaires). Sécurisé et inaccessible directement par URL.
+`/src`: Coeur de l'application (Classes, fonctions utilitaires). Sécurisé et inaccessible directement par URL.
 
 ---
 ## 🛠 Concepts Abordés
